@@ -1,0 +1,128 @@
+{
+  "strategy": "xgb_strategy_v1",
+  "model_path": "xgb_strategy\\model_full_safe_stage_v2\\model.json",
+  "raw_feature_count": 323,
+  "feature_count": 325,
+  "missing_feature_indicators": [
+    "missing_count",
+    "all_features_missing"
+  ],
+  "train_partitions": "0-6",
+  "valid_partitions": "7-8",
+  "train_files": [
+    "train_partition_000.parquet",
+    "train_partition_001.parquet",
+    "train_partition_002.parquet",
+    "train_partition_003.parquet",
+    "train_partition_004.parquet",
+    "train_partition_005.parquet",
+    "train_partition_006.parquet"
+  ],
+  "valid_files": [
+    "train_partition_007.parquet",
+    "train_partition_008.parquet"
+  ],
+  "use_external_memory": true,
+  "batch_size": 16384,
+  "train_rows": 10442532,
+  "valid_rows": 2785160,
+  "train_time_id_min": 0,
+  "train_time_id_max": 699999,
+  "valid_time_id_min": 700000,
+  "valid_time_id_max": 888479,
+  "params": {
+    "objective": "reg:squarederror",
+    "tree_method": "hist",
+    "device": "cpu",
+    "eval_metric": "rmse",
+    "max_bin": 128,
+    "max_depth": 4,
+    "learning_rate": 0.04,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 200.0,
+    "reg_alpha": 0.0,
+    "reg_lambda": 5.0,
+    "nthread": 8,
+    "seed": 20260711
+  },
+  "inference_nthread": 4,
+  "num_boost_round": 500,
+  "early_stopping_rounds": 40,
+  "checkpoint_interval_rounds": 20,
+  "checkpoint_dir": "xgb_strategy\\model_full_safe_stage_v2\\checkpoints",
+  "best_iteration": 299,
+  "best_score": 1.0913982889109164,
+  "prediction_clip_enabled": true,
+  "prediction_clip_source": "valid",
+  "prediction_clip_lower": -0.10742956399917603,
+  "prediction_clip_upper": 0.13755038380622864,
+  "skip_train_prediction": true,
+  "train_score": null,
+  "valid_score": 0.0015549898873520318,
+  "valid_time_bucket_scores": [
+    {
+      "time_id_min": 700000,
+      "time_id_max": 718844,
+      "rows": 282675,
+      "score": 0.003076490387658337
+    },
+    {
+      "time_id_min": 718845,
+      "time_id_max": 737689,
+      "rows": 282675,
+      "score": 0.001765895524080685
+    },
+    {
+      "time_id_min": 737690,
+      "time_id_max": 756534,
+      "rows": 281231,
+      "score": 0.0011623070383387502
+    },
+    {
+      "time_id_min": 756535,
+      "time_id_max": 775409,
+      "rows": 281291,
+      "score": 0.0009582771751420749
+    },
+    {
+      "time_id_min": 775410,
+      "time_id_max": 794254,
+      "rows": 282669,
+      "score": 0.001503260583403554
+    },
+    {
+      "time_id_min": 794255,
+      "time_id_max": 813099,
+      "rows": 282669,
+      "score": 0.001215964438475936
+    },
+    {
+      "time_id_min": 813100,
+      "time_id_max": 831944,
+      "rows": 243931,
+      "score": 0.001378769906091426
+    },
+    {
+      "time_id_min": 831945,
+      "time_id_max": 850789,
+      "rows": 282675,
+      "score": 0.0024002080047067498
+    },
+    {
+      "time_id_min": 850790,
+      "time_id_max": 869634,
+      "rows": 282669,
+      "score": 0.0015990938178275238
+    },
+    {
+      "time_id_min": 869635,
+      "time_id_max": 888479,
+      "rows": 282675,
+      "score": 0.00027307582027280564
+    }
+  ],
+  "train_prediction_finite_ratio": null,
+  "valid_prediction_finite_ratio": 1.0,
+  "elapsed_seconds": 47770.394932899995
+}
